@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --color-brand-50: #fdf2ef;
+  --color-brand-100: #fbe1da;
+  --color-brand-500: #e2583e;
+  --color-brand-600: #cc4429;
+  --color-brand-700: #a83620;
+  --color-ink: #222222;
+  --color-muted: #6a6a6a;
+  --color-line: #e5e5e5;
+}
+
+body {
+  color: var(--color-ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+
+/* Airbnb-style gradient CTA */
+.btn-brand {
+  background: linear-gradient(90deg, var(--color-brand-500), var(--color-brand-600));
+}
+.btn-brand:hover:not(:disabled) {
+  background: var(--color-brand-700);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
